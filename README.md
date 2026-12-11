@@ -24,7 +24,7 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 ## PROGRAM
 
 index.html
-
+```
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -116,9 +116,9 @@ index.html
     <script src="script.js"></script>
 </body>
 </html>
-
+```
 style.css
-
+```
 * {
     margin: 0;
     padding: 0;
@@ -385,9 +385,9 @@ footer {
         align-items: flex-start;
     }
 }
-
+```
 script.js
-
+```
 const canvas = document.getElementById("drawingCanvas");
 const ctx = canvas.getContext("2d");
 
@@ -636,7 +636,7 @@ document.getElementById("downloadBtn").addEventListener("click", () => {
 window.addEventListener("resize", setupCanvas);
 setupCanvas();
 
-
+```
 ## OUTPUT
 
 ![alt text](<Screenshot 2026-12-11 160754.png>)
