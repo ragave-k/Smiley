@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canvas Studio - Drawing App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="brand">
+            <span class="logo">✏️</span>
+            <div>
+                <h1>Canvas Studio</h1>
+                <p>Bring your imagination to life</p>
+            </div>
+        </div>
+        <span class="status" id="status">● Ready to draw</span>
+    </header>
+
+    <main class="container">
+        <section class="toolbar">
+            <div class="tool-section">
+                <h3>Drawing Tools</h3>
+                <div class="tools">
+                    <button type="button" class="tool active" data-tool="freehand">✍<span>Pen</span></button>
+                    <button type="button" class="tool" data-tool="line">╱<span>Line</span></button>
+                    <button type="button" class="tool" data-tool="rectangle">▭<span>Rectangle</span></button>
+                    <button type="button" class="tool" data-tool="circle">◯<span>Circle</span></button>
+                    <button type="button" class="tool" data-tool="eraser">🧽<span>Eraser</span></button>
+                </div>
+            </div>
+
+            <div class="tool-section">
+                <h3>Drawing Color</h3>
+                <div class="color-row">
+                    <input type="color" id="colorPicker" value="#6750e8" aria-label="Choose drawing color">
+                    <span id="colorValue">#6750E8</span>
+                </div>
+                <div class="presets">
+                    <button type="button" data-color="#6750e8" style="background:#6750e8" aria-label="Purple"></button>
+                    <button type="button" data-color="#ff5252" style="background:#ff5252" aria-label="Red"></button>
+                    <button type="button" data-color="#2196f3" style="background:#2196f3" aria-label="Blue"></button>
+                    <button type="button" data-color="#00a86b" style="background:#00a86b" aria-label="Green"></button>
+                    <button type="button" data-color="#ff9800" style="background:#ff9800" aria-label="Orange"></button>
+                    <button type="button" data-color="#111111" style="background:#111111" aria-label="Black"></button>
+                </div>
+            </div>
+
+            <div class="tool-section">
+                <h3>Brush Size</h3>
+                <div class="size-row">
+                    <input type="range" id="brushSize" min="1" max="30" value="5">
+                    <span id="sizeValue">5px</span>
+                </div>
+            </div>
+
+            <div class="tool-section actions">
+                <h3>Canvas Actions</h3>
+                <button type="button" id="undoBtn" class="action-btn">↶ Undo</button>
+                <button type="button" id="clearBtn" class="action-btn danger">🗑 Clear Canvas</button>
+                <button type="button" id="downloadBtn" class="action-btn primary">⬇ Download PNG</button>
+            </div>
+        </section>
+
+        <section class="workspace">
+            <div class="canvas-heading">
+                <div>
+                    <h2>Drawing Workspace</h2>
+                    <p>Start creating something amazing!</p>
+                </div>
+                <span class="canvas-label">800 × 500 Canvas</span>
+            </div>
+
+            <div class="canvas-container">
+                <canvas id="drawingCanvas" width="800" height="500">
+                    Your browser does not support HTML canvas.
+                </canvas>
+            </div>
+
+            <p class="hint">💡 Select a tool, choose your color and start drawing.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Created using HTML, CSS &amp; JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
